@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="askFlowManager.Infrastructure/askFlowManager.Infrastructure.csproj" />
+  <Project Path="TaskFlowManager.API/TaskFlowManager.API.csproj" />
+  <Project Path="TaskFlowManager.Application/TaskFlowManager.Application.csproj" />
+  <Project Path="TaskFlowManager.Domain/TaskFlowManager.Domain.csproj" />
+</Solution>
